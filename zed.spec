@@ -1,5 +1,5 @@
 Name:           zed
-Version:        1.30.2
+Version:        1.33.0
 Release:        0
 %global debug_package %{nil}
 Summary:        High-performance, multiplayer code editor
