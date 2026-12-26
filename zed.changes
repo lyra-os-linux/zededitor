@@ -1,4 +1,12 @@
 -------------------------------------------------------------------
+Fri Dec 25 15:00:00 UTC 2026 - Lyra OS Release <rodrigo@lyraos.com.br>
+
+- Update to upstream Zed 1.33.0. Fixes CVE-2026-44464 (insufficient
+  sanitization of externally supplied Agent prompts, < 1.33.0).
+- Pin the new release tarball by SHA-256 (matches the GitHub release
+  asset digest); LICENSE-GPL and LICENSE-APACHE are unchanged.
+
+-------------------------------------------------------------------
 Sat Nov 28 14:38:34 UTC 2026 - Lyra OS Release <rodrigo@lyraos.com.br>
 
 - Update to upstream Zed 1.30.2.
